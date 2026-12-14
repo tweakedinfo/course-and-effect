@@ -20,6 +20,6 @@ def setHomePage(text:String) =
   homeMd = text
   home.rerender()
 
-object home extends VHtmlComponent {
+object home extends DHtmlComponent {
   def render = <.div(Common.markdown(homeMd))
 }

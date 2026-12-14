@@ -4,7 +4,7 @@ import courses.*
 import mappings.*
 
 import com.wbillingsley.veautiful.Unique
-import com.wbillingsley.veautiful.html.{<, DElement, SVG, Styling, VHtmlComponent, ^}
+import com.wbillingsley.veautiful.html.{<, DElement, SVG, Styling, DHtmlComponent, ^}
 import org.scalajs.dom
 import acssite.given
 
@@ -16,7 +16,7 @@ import acssite.given
   * @param course
   * @param plan
   */
-case class LevelledGridComponent(grid:LevelledGrid, course:Course, plan:Plan) extends VHtmlComponent {
+case class LevelledGridComponent(grid:LevelledGrid, course:Course, plan:Plan) extends DHtmlComponent {
 
   var limitToMap:Boolean = true
 

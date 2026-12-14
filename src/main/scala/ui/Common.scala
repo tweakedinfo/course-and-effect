@@ -5,7 +5,7 @@
 
 package ui 
 
-import com.wbillingsley.veautiful.html.{<, DElement, Markup, DHtmlContent, ^, VHtmlComponent}
+import com.wbillingsley.veautiful.html.{<, DElement, Markup, DHtmlContent, ^, DHtmlComponent}
 import com.wbillingsley.veautiful.doctacular.{DeckBuilder, VSlides}
 
 import scala.collection.mutable
@@ -18,10 +18,10 @@ object Common {
 
   given markdownGenerator:Markup = new Markup({ (s:String) => js.Dynamic.global.marked.parse(s).asInstanceOf[String] })
 
-  def markdown(s:String) = markdownGenerator.Fixed(s)
+  def markdown(s:String) = markdownGenerator.div(s)
 
   /** A component that can load Markdown from a url and render it */
-  case class LoadMd(url:String) extends VHtmlComponent {
+  case class LoadMd(url:String) extends DHtmlComponent {
 
     import scala.concurrent.ExecutionContext.Implicits.global
     import js.Thenable.Implicits._

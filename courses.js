@@ -317,6 +317,62 @@ addCourses([
     ]
   },
 
+
+
+  {
+      code: "MCCSC",
+      name: "Master of Cybersecurity and Computing",
+      structure: [
+        {
+          name: "Computing Foundations",
+          units: [
+            "COSC110", "AMTH140", or("COSC210", "COSC240"), or("COSC120", "COSC230")
+          ]
+        },
+        {
+          name: "Cybersecurity Postgraduate Foundations",
+          units: [
+            "COSC130", choose(2, "COSC481", "COSC482", "COSC483", "COSC484"), or("COSC540", "COSC581")
+          ]
+        },
+        { 
+          name: "Cybersecurity Postgraduate Intermediate",
+          units: [
+            or("COSC540", "COSC581"),
+            choose(2, "COSC481", "COSC482", "COSC483", "COSC484"),
+            or("COSC582", "COSC510")
+          ]
+        },
+        { 
+          name: "Research Thesis Option (Alternative to Industry Project)",
+          units: [
+            "COSC593"
+          ]
+        },
+        { 
+          name: "Industry Project Option (Alternative to Research Thesis)",
+          units: [
+            "COSC596", choose(2, "COSC510", "COSC550", "COSC582", "PMTH338")
+          ]
+        }
+      ],
+      plans: {
+        "Full-time, T1 start, Industry Project": [
+          { name: "Y1 Trimester 1", units: [ "COSC110", "COSC120", "COSC130", "COSC210" ] },
+          { name: "Y1 Trimester 2", units: [ "AMTH140", "COSC483", "COSC484", "COSC581" ] },
+          { name: "Y2 Trimester 1", units: [ "COSC481", "COSC482", "COSC540", "ICT Elective" ] },
+          { name: "Y2 Trimester 2", units: [ "COSC596", choose(2, "COSC510", "COSC550", "COSC582", "PMTH338") ] },
+        ],
+        "Full-time, T1 start, Research Thesis": [
+          { name: "Y1 Trimester 1", units: [ "COSC110", "COSC120", "COSC130", "COSC210" ] },
+          { name: "Y1 Trimester 2", units: [ "AMTH140", "COSC483", "COSC484", "COSC581" ] },
+          { name: "Y2 Trimester 1", units: [ "COSC481", "COSC482", "COSC540", "ICT Elective" ] },
+          { name: "Y2 Trimester 2", units: [ "COSC593" ] },
+        ]
+      }
+    },
+  
+
   {
       code: "MIT",
       name: "Master of Information Technology",
@@ -447,7 +503,37 @@ addCourses([
       pages: [
        cbok.v3_2.page, edison.page, cs2023ai.page, idverify.page//ccdsc.page
     ]
-      
+
+    },
+
+
+    {
+      code: "GCAII",
+      name: "Graduate Certificate in AI Innovation",
+      structure: [
+        {
+          name: "Core",
+          units: [
+            "BUS410", "BUS599", "ICT412", "LLM580"
+          ]
+        }
+      ],
+      plans: {
+        "Part-time, T2 start": [
+          { name: "Y1 Trimester 2", units: [ "BUS410", "ICT412" ] },
+          { name: "Y1 Trimester 3", units: [ "LLM580", "BUS599" ] },  // BUS599 should be taken in the final trimester of study
+        ]
+      },
+      pages: [
+        cbok.v3_2.page, cs2023ai.page, idverify.page, effects.page
+      ],
+      learningOutcomes: [
+        "critically analyse and apply artificial intelligence concepts and technologies, with a focus on their strategic integration into business models, innovation processes, and enterprise transformation;",
+        "evaluate the ethical, cultural, and social implications of AI development and deployment, and apply this understanding to design responsible, inclusive, and sustainable AI solutions;",
+        "design and implement innovative, AI-driven solutions that address complex, real-world problems through the integration of business strategy, systems thinking, and digital innovation;",
+        "demonstrate advanced communication and storytelling skills to convey complex AI concepts, innovations, and solutions persuasively to specialist and non-specialist stakeholders; and",
+        "demonstrate leadership by applying innovation theory, entrepreneurial practices, and leadership skills to deliver high-impact AI initiatives."
+      ]
     },
 
 

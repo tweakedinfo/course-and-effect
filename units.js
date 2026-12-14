@@ -1664,4 +1664,155 @@ addUnits([
     },
 
 
+    // Graduate Certificate in AI Innovation units
+
+    {
+      code: "ICT412",
+      name: "Foundations of AI for Professionals",
+      prereq: [ "candidature in a postgraduate award; or candidature in a bachelor's award and 24cp" ],
+      mappings: [
+        cbok.v3_2.Impacts.level(2), cbok.v3_2.Practitioner.level(2), cbok.v3_2.Communication.level(2),
+        cbok.v3_2.Fundamentals.level(2), cbok.v3_2.Computing.level(2), cbok.v3_2.Application.level(2),
+
+        cs2023ai.FundamentalIssues, cs2023ai.MachineLearning, cs2023ai.NLP, cs2023ai.Agents, cs2023ai.Applications,
+
+        idverify.DataTrails, idverify.PersonalisedAssessment, idverify.TurnItIn
+      ],
+      tags: [ "Advanced" ],
+      assessments: [
+        assessment({
+          name: "Tick Exercises: Part I",
+          grade: [ grade.weighted(15), grade.hurdle ],
+          ev: [
+            [ evidence.logs, evidence.marked(15) ],
+          ]
+        }),
+        assessment({
+          name: "Tick Exercises: Part II",
+          grade: [ grade.weighted(15), grade.hurdle ],
+          ev: [
+            [ evidence.logs, evidence.marked(15) ],
+          ]
+        }),
+        assessment({
+          name: "Participation",
+          grade: [ grade.weighted(15) ],
+          ev: [
+            [ evidence.discussions, evidence.marked(15) ],
+            [ evidence.logs, evidence.audited ],
+          ]
+        }),
+        assessment({
+          name: "Portfolio",
+          grade: [ grade.weighted(55), grade.hurdle ],
+          ev: [
+            [ evidence.logs, evidence.audited ],
+            [ evidence.discussions, evidence.audited ],
+          ]
+        }),
+      ]
+    },
+
+    {
+      code: "BUS410",
+      name: "AI Strategy and Implementation for Business",
+      prereq: [ "candidature in a postgraduate award; or candidature in a bachelor's award and 48cp" ],
+      mappings: [
+        cbok.v3_2.Impacts.level(2), cbok.v3_2.Communication.level(3), cbok.v3_2.Practitioner.level(2),
+        cbok.v3_2.Application.level(2), cbok.v3_2.Governance.level(3),
+
+        cs2023ai.Applications,
+
+        idverify.TurnItIn, idverify.Video, idverify.PersonalisedAssessment
+      ],
+      tags: [ "Advanced" ],
+      assessments: [
+        assessment({
+          name: "Applied Strategy Report",
+          grade: [ grade.weighted(25), grade.hurdle ],
+          ev: []
+        }),
+        assessment({
+          name: "Executive Briefing Presentation",
+          grade: [ grade.weighted(50), grade.hurdle ],
+          ev: [
+            [ evidence.performance, evidence.marked(50) ],
+          ]
+        }),
+        assessment({
+          name: "Professional Reflection",
+          grade: [ grade.weighted(25), grade.hurdle ],
+          ev: []
+        }),
+      ]
+    },
+
+    {
+      code: "LLM580",
+      name: "AI Law and Ethics for Professionals",
+      prereq: [ "candidature in a postgraduate award" ],
+      mappings: [
+        cbok.v3_2.Ethics.level(3), cbok.v3_2.Impacts.level(3), cbok.v3_2.Communication.level(2),
+        cbok.v3_2.Governance.level(2),
+
+        cs2023ai.FundamentalIssues, cs2023ai.Applications,
+
+        idverify.Oral, idverify.Video, idverify.TurnItIn
+      ],
+      tags: [ "Advanced" ],
+      assessments: [
+        assessment({
+          name: "The Deepfake Tribunal",
+          grade: [ grade.weighted(30), grade.hurdle ],
+          ev: [
+            [ evidence.performance, evidence.marked(30) ],
+          ]
+        }),
+        assessment({
+          name: "The Inversion Brief",
+          grade: [ grade.weighted(40), grade.hurdle ],
+          ev: []
+        }),
+        assessment({
+          name: "Reverse Prompt Assembly + AI Defence",
+          grade: [ grade.weighted(30), grade.hurdle ],
+          ev: [
+            [ evidence.performance, evidence.marked(30) ],
+          ]
+        }),
+      ]
+    },
+
+    {
+      code: "BUS599",
+      name: "Innovation in Business",
+      prereq: [ "Permission from Unit Coordinator", coreq(cp(24)) ],
+      mappings: [
+        cbok.v3_2.Impacts.level(2), cbok.v3_2.Communication.level(3), cbok.v3_2.Practitioner.level(3),
+        cbok.v3_2.Application.level(2), cbok.v3_2.Projects.level(2), cbok.v3_2.Governance.level(2),
+
+        cs2023ai.Applications,
+
+        idverify.Oral, idverify.Project, idverify.PersonalisedAssessment, idverify.TurnItIn
+      ],
+      tags: [ "Advanced", "Capstone" ],
+      assessments: [
+        assessment({
+          name: "Innovation Plan: Written Report and Oral Presentation",
+          grade: [ grade.weighted(40), grade.hurdle ],
+          ev: [
+            [ evidence.performance, evidence.marked(20) ],
+          ]
+        }),
+        assessment({
+          name: "Innovation Report: Written Report and Oral Presentation",
+          grade: [ grade.weighted(60), grade.hurdle ],
+          ev: [
+            [ evidence.performance, evidence.marked(30) ],
+          ]
+        }),
+      ]
+    },
+
+
   ])
