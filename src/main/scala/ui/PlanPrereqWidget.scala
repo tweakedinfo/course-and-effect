@@ -77,11 +77,11 @@ case class PlanPrereqWidget(plan:Plan) extends DSvgComponent {
   )
 
   def subjectDetailsSVG(s:Subject) = SVG.g(^.attr("transform") := "translate(0, 15)", ^.cls := unitStyle.className,
-    SVG.text(<("tspan", ns=DElement.svgNS)(^.cls := "code", s.code),<("tspan", ns=DElement.svgNS)(" "),
-      <("tspan", ns = DElement.svgNS)(^.cls := "name", s.name, " "),
+    SVG.text(<("tspan", ns = com.wbillingsley.veautiful.svg.NS)(^.cls := "code", s.code),<("tspan", ns = com.wbillingsley.veautiful.svg.NS)(" "),
+      <("tspan", ns = com.wbillingsley.veautiful.svg.NS)(^.cls := "name", s.name, " "),
       (for 
         t <- s.tags 
-        el <- Seq(<("tspan", ns=DElement.svgNS)(^.cls := s"tag $t", t), <("tspan", ns=DElement.svgNS)(" "))
+        el <- Seq(<("tspan", ns = com.wbillingsley.veautiful.svg.NS)(^.cls := s"tag $t", t), <("tspan", ns = com.wbillingsley.veautiful.svg.NS)(" "))
       yield el)
     ),
     SVG.g(^.attr("transform") := "translate(0, 25)",

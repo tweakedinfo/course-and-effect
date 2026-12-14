@@ -3,14 +3,14 @@ package ui
 import courses.*
 
 import com.wbillingsley.veautiful.Unique
-import com.wbillingsley.veautiful.html.{<, DElement, SVG, Styling, VHtmlComponent, ^, EventMethods}
+import com.wbillingsley.veautiful.html.{<, DElement, SVG, Styling, DHtmlComponent, DDomComponent, ^, EventMethods}
 import com.wbillingsley.veautiful.svg.DSvgContent
 import org.scalajs.dom
 
 import courses.*
 
 
-case class HPlanChooser(course:Course) extends VHtmlComponent {
+case class HPlanChooser(course:Course) extends DHtmlComponent {
 
 
   val selected = stateVariable(course.plans.headOption.map(_._1))
@@ -42,7 +42,7 @@ case class HPlanChooser(course:Course) extends VHtmlComponent {
  * A Plan pre-requisite widget that lays out units in a study-period left to right to better
  * match ACS expectations
  */ 
-case class HPlanPrereqWidget(course:Course, plan:Plan) extends VHtmlComponent {
+case class HPlanPrereqWidget(course:Course, plan:Plan) extends DDomComponent {
 
   import acssite.given
 

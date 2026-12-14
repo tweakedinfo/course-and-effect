@@ -5,7 +5,7 @@ import courses.*
 import mappings.*
 
 import com.wbillingsley.veautiful.Unique
-import com.wbillingsley.veautiful.html.{<, DElement, SVG, Styling, VHtmlComponent, ^}
+import com.wbillingsley.veautiful.html.{<, DElement, SVG, Styling, DHtmlComponent, ^}
 import org.scalajs.dom
 import acssite.given
 
